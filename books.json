@@ -20175,5 +20175,52 @@
     "source_sha256": "ac53523941a3c5f7d9890959c4e31973ec0c60c340fa05884cb59723d063bbd0",
     "ai_status": "complete",
     "ai_attempts": 1
+  },
+  {
+    "id": 394,
+    "title": "القيادة الأخلاقية",
+    "title_en": "Ethical Leadership",
+    "author": "رضية بنت سليمان بن ناصر الحبسية",
+    "author_en": "",
+    "category": "إدارة تربوية",
+    "category_en": "",
+    "description": "دراسة أكاديمية تتناول مفهوم القيادة الأخلاقية وأهميتها في المؤسسات التربوية، مع التركيز على دور القائد في تعزيز القيم والأخلاق المهنية لتحقيق فاعلية العمل المدرسي.",
+    "description_en": "",
+    "publisher": "",
+    "publisher_en": "",
+    "type": "كتاب",
+    "type_en": "",
+    "target_audience": "القيادات التربوية، مديرو المدارس، الباحثون في الإدارة التربوية، وطلاب الدراسات العليا في التربية.",
+    "target_audience_en": "",
+    "year": 0,
+    "pages": 154,
+    "file_size": "11.5 MB",
+    "isbn": "",
+    "keywords": [
+      "القيادة الأخلاقية",
+      "الإدارة التربوية",
+      "القيم المهنية",
+      "القيادة المدرسية",
+      "السلوك القيادي"
+    ],
+    "keywords_en": [],
+    "key_points": [
+      "العلاقة بين القيادة والأخلاق في العمل التربوي",
+      "مكونات وعناصر القيادة الأخلاقية",
+      "القيادة الأخلاقية كنموذج للمدرسة المعاصرة",
+      "أهمية القيم في اتخاذ القرارات الإدارية",
+      "تطوير مهارات القادة التربويين"
+    ],
+    "key_points_en": [],
+    "featured": false,
+    "badge_text": "",
+    "badge_text_en": "",
+    "file_path": "pdf/77777.pdf",
+    "file_name": "77777.pdf",
+    "file_type": "PDF",
+    "cover_image": "covers/394.webp",
+    "source_sha256": "a82ec4ee727a649fa4c3719eccc8b8f1a5ef6cbaafa2c57f0e63f0862fc463f7",
+    "ai_status": "complete",
+    "ai_attempts": 1
   }
 ]
