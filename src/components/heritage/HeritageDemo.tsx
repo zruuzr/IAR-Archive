@@ -36,7 +36,7 @@ import { AN_SIGN, SUMER_SIGNS } from './seal-signs';
 
 const CHIPS = [
   { key: 'all', label: 'كل المراجع' },
-  { key: 'edu', label: 'التعليم والتربية' },
+  { key: 'ops', label: 'بحوث العمليات' },
   { key: 'acct', label: 'المحاسبة والمالية' },
   { key: 'econ', label: 'الاقتصاد' },
   { key: 'stat', label: 'الإحصاء والرياضيات' },

@@ -17,14 +17,14 @@ export interface DemoBook {
 export const DEMO_BOOKS: readonly DemoBook[] = [
   {
     id: 1,
-    title: 'دليل الطالب للقبول المركزي في الجامعات العراقية',
-    author: 'وزارة التعليم العالي والبحث العلمي',
-    category: 'التعليم والقبول',
-    type: 'دليل رسمي',
-    year: 2026,
-    pages: 140,
-    size: '9.63 MB',
-    group: 'edu'
+    title: 'مدخل إلى بحوث العمليات',
+    author: 'أ.د. حامد سعد نور الشمرتي، علي خليل الزبيدي',
+    category: 'بحوث العمليات',
+    type: 'كتاب أكاديمي',
+    year: 2007,
+    pages: 522,
+    size: '78.9 MB',
+    group: 'ops'
   },
   {
     id: 95,
@@ -282,10 +282,10 @@ export const DEMO_PATHWAYS = [
     color: '#27346b'
   },
   {
-    key: 'edu',
-    label: 'التعليم والتربية',
-    count: 6,
-    blurb: 'القبول والإدارة التربوية',
+    key: 'ops',
+    label: 'بحوث العمليات',
+    count: 4,
+    blurb: 'النمذجة الكمية واتخاذ القرار',
     color: '#7a4a1f'
   },
   {
@@ -297,5 +297,5 @@ export const DEMO_PATHWAYS = [
   }
 ] as const;
 
-export const DEMO_TOTAL_BOOKS = 254;
-export const DEMO_TOTAL_CATEGORIES = 145;
+export const DEMO_TOTAL_BOOKS = 410;
+export const DEMO_TOTAL_CATEGORIES = 206;

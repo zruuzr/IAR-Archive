@@ -310,12 +310,12 @@ describe('catalog-query — real books.json categories and bundle parameter pars
     expect(categoriesAr).toHaveLength(expectedCategoryCount);
     expect(categoriesEn).toHaveLength(expectedCategoryCount);
     expect(categoriesAr[0]).toEqual({
-      key: 'التعليم والقبول',
-      label: 'التعليم والقبول'
+      key: 'بحوث العمليات',
+      label: 'بحوث العمليات'
     });
     expect(categoriesEn[0]).toEqual({
-      key: 'التعليم والقبول',
-      label: 'Education & Admissions'
+      key: 'بحوث العمليات',
+      label: 'Operations Research'
     });
 
     const chipsAr = getCategoryChips(realBooks, 'ar');
