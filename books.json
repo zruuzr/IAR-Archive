@@ -21145,10 +21145,10 @@
     "featured": false,
     "badge_text": "",
     "badge_text_en": "",
-    "file_path": "pdf/التدريب_الفعال_منهجي_وتطبيقي_باسم_الحميري.pdf",
-    "file_name": "التدريب_الفعال_منهجي_وتطبيقي_باسم_الحميري.pdf",
+    "file_path": "pdf/التدريب_الفعال.pdf",
+    "file_name": "التدريب_الفعال.pdf",
     "file_type": "PDF",
-    "cover_image": "covers/413.webp",
+    "cover_image": "covers/413.png",
     "source_sha256": "db5f8e3cdfe5b946d62701a51f374b3d1e47375a153845ad0e1eef94436e0dcb",
     "ai_status": "complete",
     "ai_attempts": 1
