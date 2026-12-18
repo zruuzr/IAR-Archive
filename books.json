@@ -21304,5 +21304,52 @@
     "source_sha256": "f9a66f77d5f21b8b4f261ddd555ad11b7c90cea5c863e78778e49498efcb538c",
     "ai_status": "complete",
     "ai_attempts": 1
+  },
+  {
+    "id": 417,
+    "title": "إدارة التسويق",
+    "title_en": "Marketing Management",
+    "author": "الأستاذ الدكتور ثامر ياسر البكري",
+    "author_en": "",
+    "category": "إدارة الأعمال",
+    "category_en": "",
+    "description": "كتاب أكاديمي يتناول مفاهيم إدارة التسويق، ونظم المعلومات التسويقية، وسلوك المستهلك، وتجزئة السوق، مع التركيز على البيئة التسويقية والتوجهات الإدارية المختلفة.",
+    "description_en": "",
+    "publisher": "",
+    "publisher_en": "",
+    "type": "كتاب تعليمي",
+    "type_en": "",
+    "target_audience": "طلاب كليات الإدارة والاقتصاد والباحثون في مجال التسويق",
+    "target_audience_en": "",
+    "year": 2002,
+    "pages": 83,
+    "file_size": "17.8 MB",
+    "isbn": "",
+    "keywords": [
+      "إدارة التسويق",
+      "سلوك المستهلك",
+      "نظم المعلومات التسويقية",
+      "تجزئة السوق",
+      "المزيج التسويقي"
+    ],
+    "keywords_en": [],
+    "key_points": [
+      "مفهوم التسويق وتطوره التاريخي",
+      "نظم المعلومات التسويقية وبحوث التسويق",
+      "تحليل سلوك المستهلك والعوامل المؤثرة فيه",
+      "تجزئة السوق للمنتجات الاستهلاكية والصناعية",
+      "البيئة التسويقية الداخلية والخارجية"
+    ],
+    "key_points_en": [],
+    "featured": false,
+    "badge_text": "",
+    "badge_text_en": "",
+    "file_path": "pdf/ادارة_التسوبف.pdf",
+    "file_name": "ادارة_التسوبف.pdf",
+    "file_type": "PDF",
+    "cover_image": "covers/417.webp",
+    "source_sha256": "40708df76e58272bf80342a66e4b98a1f5caaf5a63708280e2fd7a3cf996c9b7",
+    "ai_status": "complete",
+    "ai_attempts": 1
   }
 ]
